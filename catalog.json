@@ -1,0 +1,101 @@
+[
+  {
+    "id": "V001",
+    "videoId": "dQw4w9WgXcQ",
+    "topic": "Music - Brand Awareness",
+    "reference": "https://en.wikipedia.org/wiki/Rick_Astley",
+    "snapshot": {
+      "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
+      "duration_seconds": 214,
+      "view_count": 1804519340
+    }
+  },
+  {
+    "id": "V002",
+    "videoId": "jNQXAC9IVRw",
+    "topic": "Video Platform History",
+    "reference": "https://en.wikipedia.org/wiki/Me_at_the_zoo",
+    "snapshot": {
+      "title": "Me at the zoo",
+      "duration_seconds": 19,
+      "view_count": 404920267
+    }
+  },
+  {
+    "id": "V003",
+    "videoId": "kJQP7kiw5Fk",
+    "topic": "Music - Global Campaign",
+    "reference": "https://example.com/learning-resource-despacito-48291",
+    "snapshot": {
+      "title": "Luis Fonsi - Despacito ft. Daddy Yankee",
+      "duration_seconds": 282,
+      "view_count": 9100370699
+    }
+  },
+  {
+    "id": "V004",
+    "videoId": "iG9CE55wbtY",
+    "topic": "Creativity in Education",
+    "reference": "https://en.wikipedia.org/wiki/Creativity",
+    "snapshot": {
+      "title": "Do schools kill creativity? | Sir Ken Robinson | TED",
+      "duration_seconds": 1204,
+      "view_count": 24909215
+    }
+  },
+  {
+    "id": "V005",
+    "videoId": "qp0HIF3SfI4",
+    "topic": "Leadership & Motivation",
+    "reference": "https://en.wikipedia.org/wiki/Simon_Sinek",
+    "snapshot": {
+      "title": "How Great Leaders Inspire Action | Simon Sinek | TED",
+      "duration_seconds": 1115,
+      "view_count": 22494059
+    }
+  },
+  {
+    "id": "V006",
+    "videoId": "Ks-_Mh1QhMc",
+    "topic": "Communication Skills",
+    "reference": "https://en.wikipedia.org/wiki/Body_language",
+    "snapshot": {
+      "title": "Your Body Language May Shape Who You Are | Amy Cuddy | TED",
+      "duration_seconds": 1263,
+      "view_count": 28900638
+    }
+  },
+  {
+    "id": "V007",
+    "videoId": "LRSMTaBRoec",
+    "topic": "Decision Science",
+    "reference": "https://en.wikipedia.org/wiki/Lottery",
+    "snapshot": {
+      "title": "The Freedom Lottery | Kavyaa Chakraborty | TEDxThe Orchid School",
+      "duration_seconds": 642,
+      "view_count": 360
+    }
+  },
+  {
+    "id": "V008",
+    "videoId": "OkxbN79gr64",
+    "topic": "Career Development",
+    "reference": "https://en.wikipedia.org/wiki/Public_speaking",
+    "snapshot": {
+      "title": "How to reinvent yourself\u2014from a scientist-turned-magician | Kevin Quan",
+      "duration_seconds": 776,
+      "view_count": 5106
+    }
+  },
+  {
+    "id": "V009",
+    "videoId": "GTaqGYFAJaE",
+    "topic": "Community & Health",
+    "reference": "https://en.wikipedia.org/wiki/Cycling",
+    "snapshot": {
+      "title": "I'm helping kids bike to school\u2014here's why | Sam Balto | TEDxPortland",
+      "duration_seconds": 674,
+      "view_count": 6761
+    }
+  }
+]
